@@ -21,13 +21,13 @@
     "index.tsx",
     "components",
     "services",
-    "netlify/functions",
-    "vite.config.ts"
+    "netlify/functions"
   ],
   "exclude": [
     "dist",
     "node_modules",
-    "*.d.ts"
+    "*.d.ts",
+    "vite.config.ts"
   ],
   "references": [{ "path": "./tsconfig.node.json" }]
 }
