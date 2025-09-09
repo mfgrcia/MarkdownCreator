@@ -1,0 +1,5 @@
+{
+  "name": "AI Markdown Formatter",
+  "description": "An application to format raw text into clean Markdown using AI. Supports single text formatting and batch processing of .md files.",
+  "requestFramePermissions": []
+}

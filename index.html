@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF--8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Markdown Formatter</title>
+    <link rel="stylesheet" href="/styles.css">
+    <style>
+        .markdown-preview h1,
+        .markdown-preview h2,
+        .markdown-preview h3 {
+            border-bottom: 1px solid #4a5568;
+            padding-bottom: 0.3em;
+            margin-top: 24px;
+            margin-bottom: 16px;
+        }
+        .markdown-preview h1 { font-size: 2em; font-weight: bold; }
+        .markdown-preview h2 { font-size: 1.5em; font-weight: bold; }
+        .markdown-preview h3 { font-size: 1.25em; font-weight: bold; }
+        .markdown-preview p {
+            margin-bottom: 16px;
+            line-height: 1.6;
+        }
+        .markdown-preview ul,
+        .markdown-preview ol {
+            padding-left: 2em;
+            margin-bottom: 16px;
+        }
+        .markdown-preview li {
+            margin-bottom: 0.25em;
+        }
+        .markdown-preview code {
+            background-color: #2d3748;
+            padding: 0.2em 0.4em;
+            margin: 0;
+            font-size: 85%;
+            border-radius: 6px;
+            font-family: monospace;
+        }
+        .markdown-preview pre {
+            background-color: #1a202c;
+            padding: 16px;
+            border-radius: 6px;
+            overflow: auto;
+        }
+        .markdown-preview pre code {
+            background-color: transparent;
+            padding: 0;
+        }
+        .markdown-preview blockquote {
+            border-left: 0.25em solid #4a5568;
+            padding: 0 1em;
+            color: #a0aec0;
+            margin-left: 0;
+        }
+        .markdown-preview a {
+            color: #63b3ed;
+            text-decoration: none;
+        }
+        .markdown-preview a:hover {
+            text-decoration: underline;
+        }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "marked": "https://aistudiocdn.com/marked@^16.2.1",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.18.0",
+    "vite": "https://aistudiocdn.com/vite@^7.1.5",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.0.2",
+    "@netlify/functions": "https://aistudiocdn.com/@netlify/functions@^4.2.5"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-gray-900 text-white">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
